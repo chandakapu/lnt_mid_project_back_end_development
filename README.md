@@ -282,11 +282,3 @@ Dashboard statistics are cached for 5 minutes to improve performance. Cache is a
 ## License
 
 This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-## Support
-
-For issues and feature requests, please create an issue in the repository.
-
----
-
-**Built with ❤️ using Laravel 12**
