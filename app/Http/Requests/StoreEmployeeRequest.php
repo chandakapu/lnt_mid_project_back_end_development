@@ -27,7 +27,7 @@ class StoreEmployeeRequest extends FormRequest
             'last_name' => ['required', 'string', 'min:5', 'max:20'],
             'email' => ['required', 'email', 'unique:employees,email'],
             'age' => ['required', 'integer', 'min:21'],
-            'address' => ['required', 'string', 'min:10', 'max:100'],
+            'address' => ['required', 'string', 'min:10', 'max:40'],
             'phone' => ['nullable', 'string', 'regex:/^08[0-9]{7,10}$/'],
             'employee_id' => ['required', 'string', 'unique:employees,employee_id'],
             'hire_date' => ['required', 'date'],

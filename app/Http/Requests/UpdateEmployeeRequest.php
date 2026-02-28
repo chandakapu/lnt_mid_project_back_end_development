@@ -31,7 +31,7 @@ class UpdateEmployeeRequest extends FormRequest
             'last_name' => ['required', 'string', 'min:5', 'max:20'],
             'email' => ['required', 'email', Rule::unique('employees', 'email')->ignore($employeeId)],
             'age' => ['required', 'integer', 'min:21'],
-            'address' => ['required', 'string', 'min:10', 'max:100'],
+            'address' => ['required', 'string', 'min:10', 'max:40'],
             'phone' => ['nullable', 'string', 'regex:/^08[0-9]{7,10}$/'],
             'employee_id' => ['required', 'string', Rule::unique('employees', 'employee_id')->ignore($employeeId)],
             'hire_date' => ['required', 'date'],
